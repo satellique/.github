@@ -1,28 +1,11 @@
-# Satellique
+## Research at Satellique
 
-**Advancing intelligence and human capability through research and development.**
+We bring fundamental research and engineering together to pursue questions that may take years to answer. Sometimes a discovery leads to an invention. Sometimes we have to invent the tool before we can run the experiment.
 
-Satellique is an independent research and development company exploring the foundations, capabilities and applications of intelligent systems.
+Our ambition is for the next generation to take for granted what is barely possible in a laboratory today.
 
-Our work is guided by scientific curiosity, rigorous experimentation and engineering excellence.
+### On GitHub
 
-## Research Directions
+We plan to share the software and methods behind selected experiments. Our aim is to give other researchers and engineers enough detail to reproduce a result, examine its limits and build on it.
 
-- Artificial Intelligence and Machine Learning
-- Reasoning and Intelligent Systems
-- Autonomous Agents
-- Human-Computer Interaction
-- Computational Efficiency
-- Applied Research and Engineering
-
-## Our Approach
-
-We pursue research grounded in experimentation, measurable progress, responsible development and long-term technological advancement.
-
-## Connect
-
-[Website](https://satellique.com) · [Contact](mailto:hello@satellique.com)
-
----
-
-© 2026 Satellique.
+[Contact Satellique](mailto:hello@satellique.com)
